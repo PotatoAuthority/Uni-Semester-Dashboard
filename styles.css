@@ -1,0 +1,169 @@
+*{
+    margin: 0px;
+}
+.fragment-mono-regular {
+  font-family: "Fragment Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.fragment-mono-regular-italic {
+  font-family: "Fragment Mono", monospace;
+  font-weight: 400;
+  font-style: italic;
+}
+
+.rubik-bubbles-regular {
+  font-family: "Rubik Bubbles", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.rubik{
+  font-family: "Rubik", sans-serif;
+  font-optical-sizing: auto;
+}
+
+
+nav{
+    
+    background-color: black;
+}
+nav ul {
+    height: 56px;
+    list-style: none;
+    /* border: 3px solid red; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* padding: 0px; */
+    
+    padding: 0px 30px;
+
+    font-size: 1.7rem;
+    line-height: 120%;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    transition: font-size 0.3s ease;
+}
+
+nav a:hover{
+    font-size: 2.5rem;
+}
+
+.hero{
+    /* border: 3px solid tomato; */
+    text-align: center;
+    font-size: 4.375rem;
+    /* line-height: 120px; */
+    /* letter-spacing: 10%; */
+    margin-top: 10px;  
+    padding: 20px;
+}
+
+.hero h1{
+    margin: 0px;
+}
+
+.details{
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    margin-top: 20px;
+    padding: 0px 30px;
+}
+
+main{
+    width: 90%;
+    max-width: 1260px;
+    margin: 0px auto;
+}
+.current .card_container{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    text-align: center;
+    gap: 10px;
+}
+
+.card{
+    /* border: 3px solid red; */
+    height: 413px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.card p{
+    font-size: 0.875rem;
+}
+
+.card h6{
+    font-size: 2.25rem;
+    margin: 0px;
+}
+
+.middle{
+    border-left: 1px solid black;
+    border-right: 1px solid black;
+}
+
+@media screen and (min-width: 576px) and (max-width: 950px) {
+    .hero{
+        font-size: 3rem;
+    }
+
+    .card{
+        height: 253px;
+    }
+    
+    .card h6{
+        font-size: 1.5rem;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .hero{
+        font-size: 1.5rem;
+        padding: 0px;
+    }
+
+    .details{
+        font-size: 0.6rem;
+    }
+
+    nav ul{
+        font-size: 1rem;
+    }
+
+    .current .card_container{
+        grid-template-columns: repeat(1, 1fr);
+        /* gap: 20px; */
+    }
+    /* ok */
+
+    .middle{
+        border-left: 0px solid black;
+        border-right: 0px solid black;
+        border-top: 1px solid black;
+        border-bottom: 1px solid black;
+    }
+
+    .card{
+        height: 160px;
+        gap: 20px;
+    }
+
+    .card p{
+    font-size: 0.875rem;
+    }
+
+    .card h6{
+        font-size: 1rem;
+    }
+}
